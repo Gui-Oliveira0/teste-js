@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 1. Cabeçalho -->
+    <header>
+      <h1>Minhas Tarefas</h1>
+      <form id="form-tarefa" class="input-group">
+        <input type="text" id="nova-tarefa" placeholder="Adicionar nova tarefa..." required>
+        <button type="submit" id="btn-adicionar">Adicionar</button>
+      </form>
+    </header>
+
+    <!-- 2. Seção de Filtros -->
+    <section class="filtros">
+      <button class="btn-filtro ativo" data-filtro="todas">Todas</button>
+      <button class="btn-filtro" data-filtro="pendentes">Pendentes</button>
+      <button class="btn-filtro" data-filtro="concluidas">Concluídas</button>
+    </section>
+
+    <!-- 3. Lista de Tarefas -->
+    <main>
+      <ul id="lista-tarefas"></ul>
+    </main>
+
+    <!-- 4. Rodapé -->
+    <footer>
+      <span id="contador-pendentes">0 tarefas pendentes</span>
+      <button id="btn-limpar-concluidas">Limpar concluídas</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
